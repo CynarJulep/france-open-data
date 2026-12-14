@@ -9,7 +9,7 @@
 
 > **Version française** · [English version below](#english-version)
 
-Boîte à outils open-source et collection vivante d'analyses reproductibles en **SQL (DuckDB)** et **Python** sur les données publiques françaises (INSEE, DEPP, ANCT, et prochainement DREES, SSMSI, ANJ).
+Boîte à outils open-source et collection vivante d'analyses reproductibles en **SQL (DuckDB)** et **Python** sur les données publiques françaises (INSEE, DEPP, DREES, ANCT, et prochainement SSMSI, ANJ).
 
 L'objectif est de fournir des pipelines propres, documentés et réutilisables pour croiser des données administratives françaises sans approximations : jointures strictes sur le **Code Officiel Géographique (COG)**, conservation explicite du secret statistique (`CONF_STATUS`, `est_diffuse`), traçabilité SHA-256 des sources et respect des licences.
 
@@ -33,7 +33,7 @@ La première étude disponible ([`analyses/education`](analyses/education/README
 |---|---|---|---|
 | [`core/`](core/referentiels.py) | Téléchargement atomique, manifeste SHA-256 et normalisation des référentiels nationaux | COG INSEE 2026 · Filosofi 2021 · QPV 2024 (ANCT) | **Actif** |
 | [`analyses/education/`](analyses/education/README.md) | Origine sociale (IPS), valeur ajoutée au DNB (IVAC) et territoire | DEPP + `core/` | **Actif** |
-| `analyses/sante/` | Accessibilité potentielle localisée (APL) aux médecins généralistes | DREES + `core/` | Roadmap |
+| [`analyses/sante/`](analyses/sante/README.md) | Accessibilité potentielle localisée (APL) aux médecins généralistes et relève démographique | DREES + `core/` | **Actif** |
 | `analyses/securite/` | Délinquance enregistrée à l'échelle communale (2016–2025) | SSMSI + `core/` | Roadmap |
 | `analyses/jeux-en-ligne/` | Marché des jeux en ligne (2010–2025) et densités départementales | ANJ + Filosofi | Roadmap |
 
@@ -78,7 +78,7 @@ Ce projet est en développement continu par [@CynarJulep](https://github.com/Cyn
 
 # France Open Data — DuckDB & Python Toolkit
 
-Open-source toolkit and living collection of reproducible **SQL (DuckDB)** and **Python** analyses on official French public datasets (INSEE, DEPP, ANCT, with DREES, SSMSI, and ANJ on the roadmap).
+Open-source toolkit and living collection of reproducible **SQL (DuckDB)** and **Python** analyses on official French public datasets (INSEE, DEPP, DREES, ANCT, with SSMSI and ANJ on the roadmap).
 
 The goal is to provide clean, well-documented, reusable pipelines for working with French administrative data without shortcuts: strict joins on the **Official Geographic Code (COG)**, explicit handling of statistical secrecy (`CONF_STATUS`, `est_diffuse`), SHA-256 source manifests, and clear licence boundaries.
 
@@ -94,7 +94,7 @@ The first module ([`analyses/education`](analyses/education/README.md)) joins lo
 |---|---|---|---|
 | [`core/`](core/referentiels.py) | Atomic downloaders, SHA-256 manifest, and normalized national referentials | INSEE COG 2026 · Filosofi 2021 · QPV 2024 (ANCT) | **Live** |
 | [`analyses/education/`](analyses/education/README.md) | Student social background (IPS), DNB value-added (IVAC), and territory | DEPP + `core/` | **Live** |
-| `analyses/sante/` | Potential localized accessibility (APL) to general practitioners | DREES + `core/` | Roadmap |
+| [`analyses/sante/`](analyses/sante/README.md) | Potential localized accessibility (APL) to GPs and ≤ 65 demographic cliff | DREES + `core/` | **Live** |
 | `analyses/securite/` | Recorded crime at commune level (2016–2025) | SSMSI + `core/` | Roadmap |
 | `analyses/jeux-en-ligne/` | Online gambling market (2010–2025) & departmental densities | ANJ + Filosofi | Roadmap |
 

@@ -1,0 +1,15 @@
+[
+  {
+    "filename": "apl_medecins_generalistes.xlsx",
+    "url": "https://data.drees.solidarites-sante.gouv.fr/api/v2/catalog/datasets/530_l-accessibilite-potentielle-localisee-apl/attachments/indicateur_d_apl_aux_medecins_generalistes_xlsx",
+    "final_url": "https://data.drees.solidarites-sante.gouv.fr/api/v2/catalog/datasets/530_l-accessibilite-potentielle-localisee-apl/attachments/indicateur_d_apl_aux_medecins_generalistes_xlsx",
+    "source_page": "https://www.data.gouv.fr/datasets/accessibilite-potentielle-localisee-apl-aux-professionnels-de-sante",
+    "producer": "DREES (OSAM / BPS)",
+    "millesime": "2022–2024",
+    "license": "Licence Ouverte v2.0",
+    "bytes": 7340452,
+    "sha256": "21c73deff57dc7a83a3cd6fcfd5b5ceb8c7a40e98590a50b5b1194f2dd4d75a2",
+    "downloaded_utc": "2026-12-14T17:47:24Z",
+    "notes": "Indicateur d'APL aux médecins généralistes (feuilles APL 2022, APL 2023, APL 2024). Champ : France hors Mayotte."
+  }
+]

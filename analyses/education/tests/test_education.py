@@ -26,10 +26,7 @@ PROCESSED_READY = all(
     ]
 )
 
-if str(ANALYSIS_DIR / "src") not in sys.path:
-    sys.path.insert(0, str(ANALYSIS_DIR / "src"))
-
-from run_queries import get_connection  # noqa: E402
+from analyses.education.src.run_queries import get_connection
 
 
 def test_sql_files_and_figures_exist() -> None:

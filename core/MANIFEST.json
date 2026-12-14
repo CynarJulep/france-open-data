@@ -1,0 +1,41 @@
+[
+  {
+    "filename": "v_commune_2026.csv",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/8740222/v_commune_2026.csv",
+    "final_url": "https://www.insee.fr/fr/statistiques/fichier/8740222/v_commune_2026.csv",
+    "source_page": "https://www.insee.fr/fr/information/8740222",
+    "producer": "INSEE",
+    "millesime": "2026-01-01",
+    "license": "Licence Ouverte v2.0 (INSEE)",
+    "bytes": 3565935,
+    "sha256": "7be1153de3a63df48fa0ca77f8490c8a0c5c9c4eb12f5cec1ca7f70b0237b1d3",
+    "downloaded_utc": "2026-12-14T17:03:38Z",
+    "notes": "Code Officiel Géographique (COG) au 1er janvier 2026."
+  },
+  {
+    "filename": "base-cc-filosofi-2021-geo2025_csv.zip",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/7756729/base-cc-filosofi-2021-geo2025_csv.zip",
+    "final_url": "https://www.insee.fr/fr/statistiques/fichier/7756729/base-cc-filosofi-2021-geo2025_csv.zip",
+    "source_page": "https://www.insee.fr/fr/statistiques/7756729",
+    "producer": "INSEE",
+    "millesime": "2021 (géographie 2025)",
+    "license": "Licence Ouverte v2.0 (INSEE)",
+    "bytes": 5063469,
+    "sha256": "24961b1217ce760c8159dc16cd57d4ef9bbc2939fae34005dad91e695e95aa95",
+    "downloaded_utc": "2026-12-14T17:03:39Z",
+    "notes": "Champ : métropole, Martinique et La Réunion (hors Guadeloupe, Guyane, Mayotte)."
+  },
+  {
+    "filename": "listeqp2024-cog2025.csv",
+    "url": "https://static.data.gouv.fr/resources/quartiers-prioritaires-de-la-politique-de-la-ville-qpv/20260721-095036/listeqp2024-cog2025.csv",
+    "final_url": "https://static.data.gouv.fr/resources/quartiers-prioritaires-de-la-politique-de-la-ville-qpv/20260721-095036/listeqp2024-cog2025.csv",
+    "source_page": "https://www.data.gouv.fr/datasets/quartiers-prioritaires-de-la-politique-de-la-ville-qpv",
+    "producer": "ANCT",
+    "millesime": "2024 (COG 2025)",
+    "license": "Licence Ouverte v2.0 (fr-lo)",
+    "bytes": 197147,
+    "sha256": "2dbf361b8e6d9436f062a5c726737a8ca1883545bba32504c7e8cda485368005",
+    "downloaded_utc": "2026-12-14T17:03:39Z",
+    "notes": "Liste des quartiers prioritaires de la politique de la ville (QPV)."
+  }
+]

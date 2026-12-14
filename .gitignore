@@ -1,0 +1,23 @@
+# Raw and processed datasets (never committed)
+data/raw/
+**/data/raw/
+data/processed/
+**/data/processed/
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.ods
+
+# Local agent instructions (not part of the public repo)
+AGENTS.md
+.agents/
+
+# Python environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# System & secrets
+.DS_Store
+.env

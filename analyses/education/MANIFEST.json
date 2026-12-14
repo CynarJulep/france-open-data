@@ -1,0 +1,28 @@
+[
+  {
+    "filename": "ips_colleges_ap2023.csv",
+    "url": "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-ips-colleges-ap2023/exports/csv?use_labels=true",
+    "final_url": "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-ips-colleges-ap2023/exports/csv?use_labels=true",
+    "source_page": "https://data.education.gouv.fr/explore/dataset/fr-en-ips-colleges-ap2023/",
+    "producer": "DEPP (Ministère de l'Éducation nationale)",
+    "millesime": "Rentrées 2023-2024 à 2025-2026",
+    "license": "Licence Ouverte v2.0 (data.education.gouv.fr; le harvest data.gouv.fr indique notspecified)",
+    "bytes": 3875151,
+    "sha256": "7ae96dec710116a69b1535cefaab1d713a4554c556882d92e824826059cd91e1",
+    "downloaded_utc": "2026-12-14T17:32:17Z",
+    "notes": "Export CSV avec libellés (use_labels=true). Rupture de série en 2022."
+  },
+  {
+    "filename": "ivac_colleges.csv",
+    "url": "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-indicateurs-valeur-ajoutee-colleges/exports/csv?use_labels=true",
+    "final_url": "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-indicateurs-valeur-ajoutee-colleges/exports/csv?use_labels=true",
+    "source_page": "https://data.education.gouv.fr/explore/dataset/fr-en-indicateurs-valeur-ajoutee-colleges/",
+    "producer": "DEPP (Ministère de l'Éducation nationale)",
+    "millesime": "Sessions 2022 à 2025",
+    "license": "Licence Ouverte v2.0",
+    "bytes": 4116831,
+    "sha256": "125cdac562d967b64706c252014e8c185b2a7877e11aaa4c68d310708382c878",
+    "downloaded_utc": "2026-12-14T17:32:17Z",
+    "notes": "Indicateurs de valeur ajoutée des collèges (IVAC). Ne contient pas le code commune INSEE."
+  }
+]

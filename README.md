@@ -58,6 +58,9 @@ uv run python analyses/education/src/ingest.py
 uv run python analyses/education/src/run_queries.py
 uv run python analyses/education/src/make_figures.py
 
+# Exporter les fiches JSON par commune et département (outputs/web/)
+uv run python -m core.export_communes
+
 # Lancer la suite de tests
 uv run pytest -v
 ```
@@ -113,6 +116,7 @@ uv sync --python 3.12
 uv run python analyses/education/src/ingest.py
 uv run python analyses/education/src/run_queries.py
 uv run python analyses/education/src/make_figures.py
+uv run python -m core.export_communes
 uv run pytest -v
 ```
 

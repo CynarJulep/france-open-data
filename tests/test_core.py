@@ -27,6 +27,9 @@ def test_required_files_exist() -> None:
         "analyses/education/src/ingest.py",
         "analyses/education/src/run_queries.py",
         "analyses/education/src/make_figures.py",
+        "web/index.html",
+        "web/style.css",
+        "web/app.js",
     ]
     for rel_path in expected:
         assert (ROOT / rel_path).is_file(), f"Missing expected file: {rel_path}"

@@ -58,8 +58,11 @@ uv run python analyses/education/src/ingest.py
 uv run python analyses/education/src/run_queries.py
 uv run python analyses/education/src/make_figures.py
 
-# Exporter les fiches JSON par commune et département (outputs/web/)
-uv run python -m core.export_communes
+# Exporter les fiches JSON par commune et département (web/data/)
+uv run python -m core.export_communes --out-dir web/data
+
+# Lancer l'explorateur web en local
+python3 -m http.server 8000 -d web
 
 # Lancer la suite de tests
 uv run pytest -v

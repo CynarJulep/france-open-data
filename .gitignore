@@ -8,6 +8,7 @@ data/processed/
 *.duckdb.wal
 *.ods
 outputs/web/
+web/data/
 
 # Local agent instructions (not part of the public repo)
 AGENTS.md

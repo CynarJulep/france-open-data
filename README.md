@@ -1,4 +1,4 @@
-# France Open Data — DuckDB & Python Toolkit
+# France Open Data — Observatoire des territoires et politiques publiques
 
 <p align="left">
   <a href="https://github.com/CynarJulep/france-open-data/actions/workflows/ci.yml"><img src="https://github.com/CynarJulep/france-open-data/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
@@ -15,15 +15,12 @@ L'objectif est de fournir des pipelines propres, documentés et réutilisables p
 
 ---
 
-## Aperçu · Éducation (DEPP : IPS, IVAC & Territoire)
+## Aperçu des 3 axes actifs
 
-La première étude disponible ([`analyses/education`](analyses/education/README.md)) croise l'Indice de position sociale (IPS `2024-2025`), la valeur ajoutée au DNB (`IVAC 2025`), la pauvreté communale (`Filosofi 2021`) et les quartiers prioritaires (`QPV 2024`).
-
-| Écart public / privé par académie | Inscription territoriale (QPV & pauvreté) |
-|---|---|
-| ![Écart d'IPS moyen public vs privé par académie](analyses/education/outputs/figures/02_gap_public_prive_academies.png) | ![Inscription territoriale de l'IPS : QPV et pauvreté communale](analyses/education/outputs/figures/03_ips_territoire_qpv_pauvrete.png) |
-
-→ Note méthodologique complète et 7 requêtes SQL : [**analyses/education/README.md**](analyses/education/README.md)
+| Éducation (DEPP) | Santé (DREES) | Sécurité (SSMSI) |
+|---|---|---|
+| ![Écart d'IPS moyen public vs privé par académie](analyses/education/outputs/figures/02_gap_public_prive_academies.png) | ![Accessibilité aux généralistes : impact des > 65 ans](analyses/sante/outputs/figures/01_apl_total_vs_65_departements.png) | ![Évolution nationale 2016–2025](analyses/securite/outputs/figures/02_evolution_indicateurs_2016_2025.png) |
+| IPS des collèges, valeur ajoutée au DNB (`IVAC`) et contexte communal → [analyses/education](analyses/education/README.md) | Accessibilité potentielle localisée (`APL`) aux généralistes et relève démographique ≤ 65 ans → [analyses/sante](analyses/sante/README.md) | Délinquance enregistrée 2016–2025, concentration communale et secret statistique → [analyses/securite](analyses/securite/README.md) |
 
 ---
 
@@ -76,17 +73,17 @@ Ce projet est en développement continu par [@CynarJulep](https://github.com/Cyn
 
 <a id="english-version"></a>
 
-# France Open Data — DuckDB & Python Toolkit
+# France Open Data — French Public Policy & Territorial Data
 
-Open-source toolkit and living collection of reproducible **SQL (DuckDB)** and **Python** analyses on official French public datasets (INSEE, DEPP, DREES, SSMSI, ANCT, with ANJ on the roadmap).
+Open-source repository of reproducible **SQL (DuckDB)** and **Python** analyses on official French public datasets (INSEE, DEPP, DREES, SSMSI, ANCT, with ANJ on the roadmap).
 
 The goal is to provide clean, well-documented, reusable pipelines for working with French administrative data without shortcuts: strict joins on the **Official Geographic Code (COG)**, explicit handling of statistical secrecy (`CONF_STATUS`, `est_diffuse`), SHA-256 source manifests, and clear licence boundaries.
 
-## Preview · Education (DEPP: IPS, IVAC & Territory)
+## Preview · 3 live pillars
 
-The first module ([`analyses/education`](analyses/education/README.md)) joins lower-secondary social position scores (`IPS 2024–2025`), DNB *valeur ajoutée* (`IVAC 2025`), communal poverty rates (`Filosofi 2021`), and priority neighborhoods (`QPV 2024`).
-
-→ Full methodological note and 7 DuckDB SQL queries: [**analyses/education/README.md**](analyses/education/README.md)
+- **Éducation (DEPP):** lower-secondary IPS (`2024–2025`), DNB *valeur ajoutée* (`IVAC 2025`), and communal context → [**analyses/education**](analyses/education/README.md)
+- **Santé (DREES):** potential localized accessibility (`APL`) to general practitioners and the ≤ 65 retirement cliff → [**analyses/sante**](analyses/sante/README.md)
+- **Sécurité (SSMSI):** recorded crime 2016–2025, spatial concentration, and strict statistical secrecy handling → [**analyses/securite**](analyses/securite/README.md)
 
 ## Modules
 

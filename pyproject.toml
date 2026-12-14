@@ -1,7 +1,7 @@
 [project]
 name = "france-open-data"
 version = "0.1.0"
-description = "Reproducible DuckDB + Python toolkit and analyses on official French public datasets"
+description = "Observatoire open-source de données publiques françaises (INSEE, DEPP, DREES, SSMSI, ANCT)"
 readme = "README.md"
 requires-python = ">=3.11,<3.14"
 dependencies = [

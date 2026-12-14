@@ -1,0 +1,28 @@
+[
+  {
+    "filename": "ssmsi_communal.parquet",
+    "url": "https://static.data.gouv.fr/resources/bases-statistiques-communale-departementale-et-regionale-de-la-delinquance-enregistree-par-la-police-et-la-gendarmerie-nationales/20260709-120017/donnee-comm-data.gouv-parquet-2025-geographie2026-produit-le2026-06-25.parquet",
+    "final_url": "https://static.data.gouv.fr/resources/bases-statistiques-communale-departementale-et-regionale-de-la-delinquance-enregistree-par-la-police-et-la-gendarmerie-nationales/20260709-120017/donnee-comm-data.gouv-parquet-2025-geographie2026-produit-le2026-06-25.parquet",
+    "source_page": "https://www.data.gouv.fr/datasets/bases-statistiques-communale-departementale-et-regionale-de-la-delinquance-enregistree-par-la-police-et-la-gendarmerie-nationales",
+    "producer": "Ministère de l'Intérieur — SSMSI",
+    "millesime": "2016–2025 (géographie 2026, produit le 2026-06-25)",
+    "license": "Licence Ouverte v2.0 (lov2)",
+    "bytes": 16095547,
+    "sha256": "09f0897e99bd7b34c65f8dfa9adb43bb5994e9515b8e173c0300ef5fbcb28a52",
+    "downloaded_utc": "2026-12-14T17:50:54Z",
+    "notes": "Base communale (5,238M lignes). Règle : filtrer est_diffuse='diff' ; ne jamais imputer 0 sur ndiff."
+  },
+  {
+    "filename": "ssmsi_departemental.csv",
+    "url": "https://static.data.gouv.fr/resources/bases-statistiques-communale-departementale-et-regionale-de-la-delinquance-enregistree-par-la-police-et-la-gendarmerie-nationales/20260709-120038/donnee-dep-data.gouv-2025-geographie2026-produit-le2026-06-25.csv",
+    "final_url": "https://static.data.gouv.fr/resources/bases-statistiques-communale-departementale-et-regionale-de-la-delinquance-enregistree-par-la-police-et-la-gendarmerie-nationales/20260709-120038/donnee-dep-data.gouv-2025-geographie2026-produit-le2026-06-25.csv",
+    "source_page": "https://www.data.gouv.fr/datasets/bases-statistiques-communale-departementale-et-regionale-de-la-delinquance-enregistree-par-la-police-et-la-gendarmerie-nationales",
+    "producer": "Ministère de l'Intérieur — SSMSI",
+    "millesime": "2016–2025 (géographie 2026, produit le 2026-06-25)",
+    "license": "Licence Ouverte v2.0 (lov2)",
+    "bytes": 2001231,
+    "sha256": "05fd70cbfe72f694826a8431630aa798071ab1f653b61fafbfc90a816b0122b1",
+    "downloaded_utc": "2026-12-14T17:50:54Z",
+    "notes": "Base départementale (inclut les indicateurs non diffusés à l'échelle communale, ex. homicides)."
+  }
+]
